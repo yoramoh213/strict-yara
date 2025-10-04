@@ -1,0 +1,212 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* nav */
+
+.nav{
+    padding: 15px;
+    padding-left: 300px;
+    background-color: rgb(230, 227, 227);
+}
+.nav h4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+
+/* banner */
+
+.banner{
+    background-image: url(header.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+    text-align: center;
+    color: white;
+}
+
+.banner *{
+    padding-bottom: 5px;
+}
+.banner hr{
+    border: none;
+    border-top: 1.5px solid rgb(32, 131, 245);
+    width: 35%;
+    margin: auto;
+    padding-bottom: 30px;
+}
+.banner p{
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 60px;
+    word-spacing: 3x;
+
+}
+
+.banner h1{
+    padding-top: 160px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 120px;
+}
+.banner button{
+    background-color: transparent;
+    border-color: rgb(32, 131, 245);
+    color: white;
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 20px;
+    border-radius: 0.2cap;
+    size: 60px;
+}
+.banner button:hover{
+    background-color: rgb(32, 131, 245);
+    cursor: pointer;
+}
+
+/* design */
+
+.design{
+    background-color: rgb(230, 227, 227);
+    text-align: center;
+    padding: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.design h2{
+    padding-bottom: 20px;
+    word-spacing: 3x;
+    font-size: 30px;
+}
+.design p{
+    color: rgb(109, 108, 108);
+    word-spacing: 3x;
+    line-height: 1.5;
+}
+
+/* cards */
+
+.cards{
+    padding: 50px;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+}
+.card{
+    margin: 5px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+.cards img{
+    padding-bottom: 20px;
+}
+.cards h3{
+    padding-bottom: 20px;
+    word-spacing: 3x;
+    line-height: 1.5;
+}
+.cards p{
+    color:rgb(109, 108, 108) ;
+    word-spacing: 3x;
+    line-height: 1.5;
+}
+
+/* showcase section  */
+
+.showcase{
+    background-color: rgb(230, 227, 227) ;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 50px 20px;
+}
+.showcase h2{
+    padding-bottom: 20px;
+    font-size: 30px;
+    word-spacing: 3x;
+}
+.showcase p{
+    color:rgb(109, 108, 108) ;
+    padding-bottom:40px;
+    word-spacing: 3x;
+}
+.imag{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 30px;
+}
+  
+
+/* contact section  */
+
+.stay{
+    background-image: url(WhatsApp\ Image\ 2025-10-03\ at\ 1.05.37\ PM.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.stay *{
+    color: white;
+}
+.stay p{
+    font-size: 15px;
+    padding-top: 10px;
+    padding-bottom: 20px;
+
+}
+.stay h2{
+    padding-top: 80px;
+    font-size: 30px;
+}
+.in button{
+    background: none;
+    border-color:rgb(32, 131, 245) ;
+    color: white;
+    padding: 10px;
+    padding-left: 45px;
+    padding-right: 45px;
+    margin-left: 200px;
+    
+}
+.in button:hover{
+    background-color:rgb(32, 131, 245) ;
+    cursor: pointer;
+}
+.in input{
+    background: none;
+    border-color:white;
+    padding: 20px;
+    margin-top: 10px;
+    color: white;
+    padding-right: 300px;
+}
+.in textarea{
+    background: none;
+    border-color: white;
+    padding: 20px;
+    margin-top: 10px;
+    color: white;
+    padding-right: 290PX;
+    padding-bottom: 110px;
+}
+.in ::placeholder{
+    color: white;
+}
+.tt{
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* footer */
+
+.footer{
+    padding: 30px;
+    padding-left: 150px;
+    background-color: rgb(230, 227, 227) ;
+}
